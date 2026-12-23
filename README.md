@@ -1,4 +1,4 @@
-# Hi, I'm Hk-178 👋
+# I'm Hk-178 
 
 **A chemist trying to do something technical.**
 
